@@ -1,0 +1,990 @@
+[
+  {
+    "university": "Université de Sétif 1 – Ferhat Abbas",
+    "wilaya": "Sétif",
+    "url": "https://www.univ-setif.dz/",
+    "masters": [
+      {"name": "Biochimie Appliquée", "licence": "Biologie"},
+      {"name": "Microbiologie Appliquée", "licence": "Biologie"},
+      {"name": "Immunologie", "licence": "Biologie"},
+      {"name": "Physiologie Cellulaire et Physiopathologie", "licence": "Biologie"},
+      {"name": "Automatisation Industrielle et Process", "licence": "Informatique"},
+      {"name": "Génie des Procédés", "licence": "Génie"},
+      {"name": "Ecologie et Environnement", "licence": "Sciences"},
+      {"name": "Finance et Banques Islamiques", "licence": "Économie"},
+      {"name": "Marketing Hôtelier et Touristique", "licence": "Économie"},
+      {"name": "Economie des Télécommunications", "licence": "Économie"},
+      {"name": "Urbanisme et Gestion des Villes", "licence": "Architecture"}
+    ]
+  },
+  {
+    "university": "Université Mohamed Khider Biskra",
+    "wilaya": "Biskra",
+    "url": "https://www.univ-biskra.dz/",
+    "masters": [
+      {"name": "Mathématiques Appliquées", "licence": "Mathématiques"},
+      {"name": "Systèmes d’Information et Décision", "licence": "Informatique"},
+      {"name": "Réseaux et Télécommunications", "licence": "Informatique"},
+      {"name": "Intelligence Artificielle", "licence": "Informatique"},
+      {"name": "Génie Logiciel & Systèmes Distribués", "licence": "Informatique"},
+      {"name": "Physique Energétique & Energies Renouvelables", "licence": "Physique"},
+      {"name": "Microbiologie Appliquée", "licence": "Biologie"},
+      {"name": "Biotechnologie et Valorisation des Plantes", "licence": "Biologie"},
+      {"name": "Développement Agricole et Agroalimentaire", "licence": "Agronomie"},
+      {"name": "Urbanisme et Gestion des Villes", "licence": "Architecture"},
+      {"name": "Génie Chimique et Procédés de l’Environnement", "licence": "Génie"}
+    ]
+  },
+  {
+    "university": "Université d’Alger 1 – Benyoucef Benkhedda",
+    "wilaya": "Alger",
+    "url": "https://www.univ-alger1.dz/",
+    "masters": [
+      {"name": "Informatique (AI / CS)", "licence": "Informatique"},
+      {"name": "Mathématiques", "licence": "Mathématiques"},
+      {"name": "Physique", "licence": "Physique"},
+      {"name": "Chimie", "licence": "Chimie"},
+      {"name": "Biologie Cellulaire", "licence": "Biologie"},
+      {"name": "Physique Energétique et Energie Renouvelable", "licence": "Physique"},
+      {"name": "Sciences Economiques", "licence": "Économie"},
+      {"name": "Droit Public et Privé", "licence": "Droit"}
+    ]
+  },
+  {
+    "university": "Université d’Alger 2 – Abou el Kacem Saâd Allah",
+    "wilaya": "Alger",
+    "url": "https://www.univ-alger2.dz/",
+    "masters": [
+      {"name": "Linguistique Appliquée", "licence": "Lettres"},
+      {"name": "Didactique des Langues", "licence": "Lettres"},
+      {"name": "Littérature Comparée", "licence": "Lettres"},
+      {"name": "Traduction et Interprétation", "licence": "Lettres"},
+      {"name": "Civilisation et Culture", "licence": "Lettres"}
+    ]
+  },
+  {
+    "university": "Université de Constantine 1 – Frères Mentouri",
+    "wilaya": "Constantine",
+    "url": "https://www.univ-constantine1.dz/",
+    "masters": [
+      {"name": "Science et Technologie", "licence": "Sciences"},
+      {"name": "Médecine et Santé", "licence": "Médecine"},
+      {"name": "Sciences de l’Education", "licence": "Éducation"},
+      {"name": "Droit et Gestion", "licence": "Droit"}
+    ]
+  },
+
+  {
+    "university": "Université de Sétif 1 – Ferhat Abbas",
+    "wilaya": "Sétif",
+    "url": "https://www.univ-setif.dz/",
+    "masters": [
+      {"name": "Automatique et Robotique", "licence": "Informatique"},
+      {"name": "Génie des Procédés Pharmaceutiques", "licence": "Génie"},
+      {"name": "Génie des Polymères", "licence": "Génie"},
+      {"name": "Finance et Banques Islamiques", "licence": "Économie"},
+      {"name": "Marketing et Vente Avancé", "licence": "Économie"},
+      {"name": "Mathématiques Appliquées", "licence": "Mathématiques"},
+      {"name": "Physique Énergétique", "licence": "Physique"},
+      {"name": "Sciences de l’Environnement", "licence": "Sciences"}
+    ]
+  },
+  {
+    "university": "Université d’Alger 1 – Benyoucef Benkhedda",
+    "wilaya": "Alger",
+    "url": "https://www.univ-alger1.dz/",
+    "masters": [
+      {"name": "Informatique – Intelligence Artificielle", "licence": "Informatique"},
+      {"name": "Mathématiques Fondamentales", "licence": "Mathématiques"},
+      {"name": "Physique des Matériaux", "licence": "Physique"},
+      {"name": "Chimie Analytique et Biochimie", "licence": "Chimie"},
+      {"name": "Droit Public et Privé", "licence": "Droit"},
+      {"name": "Sciences Économiques – Econométrie", "licence": "Économie"},
+      {"name": "Biologie Cellulaire et Moléculaire", "licence": "Biologie"},
+      {"name": "Génie Logiciel Avancé", "licence": "Informatique"}
+    ]
+  },
+  {
+    "university": "Université d’Alger 2 – Abou el Kacem Saâd Allah",
+    "wilaya": "Alger",
+    "url": "https://www.univ-alger2.dz/",
+    "masters": [
+      {"name": "Didactique des Langues Étrangères", "licence": "Lettres"},
+      {"name": "Littérature Comparée", "licence": "Lettres"},
+      {"name": "Linguistique Appliquée", "licence": "Lettres"},
+      {"name": "Traduction et Interprétation", "licence": "Lettres"},
+      {"name": "Économie et Gestion", "licence": "Économie"},
+      {"name": "Psychologie Clinique", "licence": "Sciences Sociales"}
+    ]
+  },
+  {
+    "university": "Université Mohamed Khider Biskra",
+    "wilaya": "Biskra",
+    "url": "https://www.univ-biskra.dz/",
+    "masters": [
+      {"name": "Mathématiques Appliquées", "licence": "Mathématiques"},
+      {"name": "Systèmes d’Information et Décision", "licence": "Informatique"},
+      {"name": "Réseaux et Télécommunications", "licence": "Informatique"},
+      {"name": "Physique Energétique et Énergies Renouvelables", "licence": "Physique"},
+      {"name": "Biotechnologie et Valorisation des Plantes", "licence": "Biologie"},
+      {"name": "Génie Chimique et Procédés", "licence": "Génie"},
+      {"name": "Sciences de Gestion – Finance", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université Mouloud Mammeri de Tizi-Ouzou",
+    "wilaya": "Tizi Ouzou",
+    "url": "https://www.univ-tiziouzou.dz/",
+    "masters": [
+      {"name": "Mathématiques et Informatique", "licence": "Mathématiques"},
+      {"name": "Psychologie du Développement", "licence": "Sciences Sociales"},
+      {"name": "Littératures et Langues Étrangères", "licence": "Lettres"},
+      {"name": "Management des Ressources Humaines", "licence": "Économie"},
+      {"name": "Sciences Sociales – Sociologie du Développement", "licence": "Sciences Sociales"}
+    ]
+  },
+  {
+    "university": "Université de Constantine 1 – Frères Mentouri",
+    "wilaya": "Constantine",
+    "url": "https://www.univ-constantine1.dz/",
+    "masters": [
+      {"name": "Sciences et Technologies Avancées", "licence": "Sciences"},
+      {"name": "Méthodes Numériques et Physique Appliquée", "licence": "Physique"},
+      {"name": "Biotechnologie", "licence": "Biologie"},
+      {"name": "Droit et Gouvernance Publique", "licence": "Droit"},
+      {"name": "Gestion des Organisations", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Jijel – Mohamed Seddik Benyahia",
+    "wilaya": "Jijel",
+    "url": "http://www.univ-jijel.dz/",
+    "masters": [
+      {"name": "Langues et Cultures Étrangères", "licence": "Lettres"},
+      {"name": "Hydrologie et Ressources en Eau", "licence": "Sciences"},
+      {"name": "Administration Publique", "licence": "Droit"},
+      {"name": "Géologie et Géotechnique", "licence": "Génie"}
+    ]
+  },
+  {
+    "university": "Université Abou Bekr Belkaid – Tlemcen",
+    "wilaya": "Tlemcen",
+    "url": "https://www.univ-tlemcen.dz/",
+    "masters": [
+      {"name": "Anthropologie et Sociétés", "licence": "Sciences Sociales"},
+      {"name": "Droit International", "licence": "Droit"},
+      {"name": "Gestion des Entreprises", "licence": "Économie"},
+      {"name": "Chimie Organique Avancée", "licence": "Chimie"}
+    ]
+  },
+  {
+    "university": "Université Abdelhamid Ibn Badis – Mostaganem",
+    "wilaya": "Mostaganem",
+    "url": "https://www.univ-mostaganem.dz/",
+    "masters": [
+      {"name": "Sciences de l’Éducation Moderne", "licence": "Éducation"},
+      {"name": "Histoire Contemporaine", "licence": "Lettres"},
+      {"name": "Mathématiques et Applications", "licence": "Mathématiques"}
+    ]
+  },
+  {
+    "university": "Université de Tlemcen ",
+    "wilaya": "Tlemcen",
+    "url": "https://www.univ-tlemcen.dz/",
+    "masters": [
+      {"name": "Science Politique et Relations Internationales", "licence": "Droit"},
+      {"name": "Informatique et Calcul Scientifique", "licence": "Informatique"}
+    ]
+  },
+
+
+  {
+    "university": "Université de Annaba – Badji Mokhtar",
+    "wilaya": "Annaba",
+    "url": "https://www.univ-annaba.dz/",
+    "masters": [
+      {"name": "Informatique et Intelligence Artificielle", "licence": "Informatique"},
+      {"name": "Génie Civil et Bâtiment", "licence": "Génie"},
+      {"name": "Sciences de Gestion – Marketing", "licence": "Économie"},
+      {"name": "Biologie et Biotechnologie", "licence": "Biologie"},
+      {"name": "Physique Appliquée", "licence": "Physique"}
+    ]
+  },
+  {
+    "university": "Université de Blida 1 – Saad Dahlab",
+    "wilaya": "Blida",
+    "url": "https://www.univ-blida.dz/",
+    "masters": [
+      {"name": "Génie Électrique et Automatique", "licence": "Génie"},
+      {"name": "Génie Mécanique", "licence": "Génie"},
+      {"name": "Informatique et Systèmes Distribués", "licence": "Informatique"},
+      {"name": "Mathématiques et Applications", "licence": "Mathématiques"},
+      {"name": "Sciences Économiques – Finance", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Batna 1 – Hadj Lakhdar",
+    "wilaya": "Batna",
+    "url": "https://www.univ-batna.dz/",
+    "masters": [
+      {"name": "Génie Informatique et Logiciel", "licence": "Informatique"},
+      {"name": "Mathématiques Appliquées", "licence": "Mathématiques"},
+      {"name": "Biologie et Santé", "licence": "Biologie"},
+      {"name": "Droit et Administration Publique", "licence": "Droit"},
+      {"name": "Économie et Management", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Skikda – 20 Août 1955",
+    "wilaya": "Skikda",
+    "url": "https://www.univ-skikda.dz/",
+    "masters": [
+      {"name": "Sciences de l’Environnement", "licence": "Sciences"},
+      {"name": "Informatique et Réseaux", "licence": "Informatique"},
+      {"name": "Génie Civil et Urbanisme", "licence": "Génie"},
+      {"name": "Économie et Gestion des Entreprises", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Béjaïa – Abderrahmane Mira",
+    "wilaya": "Béjaia",
+    "url": "https://www.univ-bejaia.dz/",
+    "masters": [
+      {"name": "Mathématiques et Informatique", "licence": "Mathématiques"},
+      {"name": "Biologie et Biotechnologie", "licence": "Biologie"},
+      {"name": "Sciences Sociales – Sociologie", "licence": "Sciences Sociales"},
+      {"name": "Économie et Management", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Oran 1 – Ahmed Ben Bella",
+    "wilaya": "Oran",
+    "url": "https://www.univ-oran1.dz/",
+    "masters": [
+      {"name": "Génie Électrique et Automatique", "licence": "Génie"},
+      {"name": "Informatique et Intelligence Artificielle", "licence": "Informatique"},
+      {"name": "Droit International", "licence": "Droit"},
+      {"name": "Sciences Économiques – Banque et Finance", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Oran 2 – Mohamed Ben Ahmed",
+    "wilaya": "Oran",
+    "url": "https://www.univ-oran2.dz/",
+    "masters": [
+      {"name": "Génie Mécanique Avancé", "licence": "Génie"},
+      {"name": "Mathématiques Fondamentales", "licence": "Mathématiques"},
+      {"name": "Biologie Cellulaire et Moléculaire", "licence": "Biologie"},
+      {"name": "Management et Marketing", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université d’Annaba – Faculté des Sciences",
+    "wilaya": "Annaba",
+    "url": "https://www.univ-annaba.dz/",
+    "masters": [
+      {"name": "Physique Appliquée et Matériaux", "licence": "Physique"},
+      {"name": "Chimie Organique et Biochimie", "licence": "Chimie"},
+      {"name": "Sciences de Gestion – Finance", "licence": "Économie"},
+      {"name": "Biotechnologie et Microbiologie", "licence": "Biologie"}
+    ]
+  },
+  {
+    "university": "Université de Jijel – Mohamed Seddik Benyahia",
+    "wilaya": "Jijel",
+    "url": "http://www.univ-jijel.dz/",
+    "masters": [
+      {"name": "Génie Civil et Construction", "licence": "Génie"},
+      {"name": "Hydrologie et Gestion des Ressources en Eau", "licence": "Sciences"},
+      {"name": "Langues et Cultures Étrangères", "licence": "Lettres"}
+    ]
+  },
+  {
+    "university": "Université de Laghouat – Amar Telidji",
+    "wilaya": "Laghouat",
+    "url": "https://www.univ-laghouat.dz/",
+    "masters": [
+      {"name": "Génie Informatique et Systèmes", "licence": "Informatique"},
+      {"name": "Mathématiques Appliquées", "licence": "Mathématiques"},
+      {"name": "Sciences de Gestion – Management", "licence": "Économie"},
+      {"name": "Physique Energétique", "licence": "Physique"}
+    ]
+  },
+
+  {
+    "university": "Université de Ghardaïa – Ahmed Draia",
+    "wilaya": "Ghardaïa",
+    "url": "https://www.univ-ghardaia.dz/",
+    "masters": [
+      {"name": "Informatique – Systèmes et Réseaux", "licence": "Informatique"},
+      {"name": "Mathématiques et Applications", "licence": "Mathématiques"},
+      {"name": "Génie Civil et Urbanisme", "licence": "Génie"},
+      {"name": "Gestion et Économie des Organisations", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Tizi Ouzou – Faculté des Sciences",
+    "wilaya": "Tizi Ouzou",
+    "url": "https://www.univ-tiziouzou.dz/",
+    "masters": [
+      {"name": "Mathématiques Appliquées", "licence": "Mathématiques"},
+      {"name": "Informatique – Intelligence Artificielle", "licence": "Informatique"},
+      {"name": "Sciences Sociales – Psychologie", "licence": "Sciences Sociales"},
+      {"name": "Management et Ressources Humaines", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Biskra – Mohamed Khider",
+    "wilaya": "Biskra",
+    "url": "https://www.univ-biskra.dz/",
+    "masters": [
+      {"name": "Physique Appliquée et Énergétique", "licence": "Physique"},
+      {"name": "Biologie et Biotechnologie", "licence": "Biologie"},
+      {"name": "Génie Logiciel et Réseaux", "licence": "Informatique"},
+      {"name": "Économie et Gestion Avancée", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Skikda – 20 Août 1955",
+    "wilaya": "Skikda",
+    "url": "https://www.univ-skikda.dz/",
+    "masters": [
+      {"name": "Génie Mécanique et Automatique", "licence": "Génie"},
+      {"name": "Informatique et Systèmes Distribués", "licence": "Informatique"},
+      {"name": "Sciences Économiques – Finance", "licence": "Économie"},
+      {"name": "Biologie et Santé", "licence": "Biologie"}
+    ]
+  },
+  {
+    "university": "Université de Béchar – Hassiba Benbouali",
+    "wilaya": "Béchar",
+    "url": "https://www.univ-bechar.dz/",
+    "masters": [
+      {"name": "Génie Électrique et Informatique Industrielle", "licence": "Génie"},
+      {"name": "Mathématiques Appliquées", "licence": "Mathématiques"},
+      {"name": "Physique et Énergie Renouvelable", "licence": "Physique"},
+      {"name": "Management et Gestion", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Blida 2 – Boualem Bessaïh",
+    "wilaya": "Blida",
+    "url": "https://www.univ-blida2.dz/",
+    "masters": [
+      {"name": "Génie Chimique et Procédés Industriels", "licence": "Génie"},
+      {"name": "Informatique – Big Data et IA", "licence": "Informatique"},
+      {"name": "Économie et Gestion des Entreprises", "licence": "Économie"},
+      {"name": "Biologie Moléculaire et Cellulaire", "licence": "Biologie"}
+    ]
+  },
+  {
+    "university": "Université de Laghouat – Amar Telidji",
+    "wilaya": "Laghouat",
+    "url": "https://www.univ-laghouat.dz/",
+    "masters": [
+      {"name": "Mathématiques et Informatique", "licence": "Mathématiques"},
+      {"name": "Génie Informatique et Logiciel", "licence": "Informatique"},
+      {"name": "Physique Appliquée et Énergie", "licence": "Physique"},
+      {"name": "Sciences de Gestion – Management", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Ghardaïa – Faculté des Sciences",
+    "wilaya": "Ghardaïa",
+    "url": "https://www.univ-ghardaia.dz/",
+    "masters": [
+      {"name": "Sciences de l’Environnement et Écologie", "licence": "Sciences"},
+      {"name": "Génie Civil et Construction Durable", "licence": "Génie"},
+      {"name": "Biotechnologie et Microbiologie", "licence": "Biologie"},
+      {"name": "Économie et Gestion Financière", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Médéa – Yahia Fares",
+    "wilaya": "Médéa",
+    "url": "https://www.univ-medea.dz/",
+    "masters": [
+      {"name": "Génie Industriel et Maintenance", "licence": "Génie"},
+      {"name": "Informatique et Systèmes Avancés", "licence": "Informatique"},
+      {"name": "Physique Appliquée et Énergie", "licence": "Physique"},
+      {"name": "Sciences Économiques et Gestion", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Ouargla – Kasdi Merbah",
+    "wilaya": "Ouargla",
+    "url": "https://www.univ-ouargla.dz/",
+    "masters": [
+      {"name": "Génie Pétrolier et Énergies", "licence": "Génie"},
+      {"name": "Informatique et Big Data", "licence": "Informatique"},
+      {"name": "Physique et Énergie Renouvelable", "licence": "Physique"},
+      {"name": "Management et Économie du Développement", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Adrar – Ahmed Draia",
+    "wilaya": "Adrar",
+    "url": "https://www.univ-adrar.dz/",
+    "masters": [
+      {"name": "Énergies Renouvelables et Développement Durable", "licence": "Physique"},
+      {"name": "Génie des Procédés Pétroliers", "licence": "Génie"},
+      {"name": "Mathématiques Appliquées", "licence": "Mathématiques"},
+      {"name": "Gestion des Organisations", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Tamanrasset – Amar Telidji",
+    "wilaya": "Tamanrasset",
+    "url": "http://www.univ-tam.dz/",
+    "masters": [
+      {"name": "Informatique – Systèmes Embarqués", "licence": "Informatique"},
+      {"name": "Sciences des Matériaux", "licence": "Physique"},
+      {"name": "Biologie des Écosystèmes Sahariens", "licence": "Biologie"},
+      {"name": "Économie du Développement Régional", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Illizi",
+    "wilaya": "Illizi",
+    "url": "http://www.univ-illizi.dz/",
+    "masters": [
+      {"name": "Informatique – Réseaux et Systèmes", "licence": "Informatique"},
+      {"name": "Énergies Renouvelables", "licence": "Physique"},
+      {"name": "Gestion Publique", "licence": "Droit"},
+      {"name": "Hydrologie et Ressources en Eau", "licence": "Sciences"}
+    ]
+  },
+  {
+    "university": "Université de Bordj Bou Arreridj – Mohamed El Bachir El Ibrahimi",
+    "wilaya": "Bordj Bou Arreridj",
+    "url": "https://www.univ-bba.dz/",
+    "masters": [
+      {"name": "Systèmes Informatiques et Logiciels", "licence": "Informatique"},
+      {"name": "Génie Industriel et Productique", "licence": "Génie"},
+      {"name": "Sciences Économiques – Finance", "licence": "Économie"},
+      {"name": "Physique Appliquée et Optique", "licence": "Physique"}
+    ]
+  },
+  {
+    "university": "Université de Khenchela – Abbas Laghrour",
+    "wilaya": "Khenchela",
+    "url": "https://www.univ-khenchela.dz/",
+    "masters": [
+      {"name": "Mathématiques Appliquées et Modélisation", "licence": "Mathématiques"},
+      {"name": "Informatique – Big Data", "licence": "Informatique"},
+      {"name": "Biologie et Biotechnologie", "licence": "Biologie"},
+      {"name": "Management Stratégique", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Souk Ahras – Mohamed Cherif Messaadia",
+    "wilaya": "Souk Ahras",
+    "url": "https://www.univ-soukahras.dz/",
+    "masters": [
+      {"name": "Informatique – Réseaux Avancés", "licence": "Informatique"},
+      {"name": "Génie Mécanique Industriel", "licence": "Génie"},
+      {"name": "Sciences Juridiques – Droit Public", "licence": "Droit"},
+      {"name": "Économie et Finance Publique", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Tébessa – Larbi Tebessi",
+    "wilaya": "Tébessa",
+    "url": "https://www.univ-tebessa.dz/",
+    "masters": [
+      {"name": "Automatique et Informatique Industrielle", "licence": "Informatique"},
+      {"name": "Génie Civil – Structures", "licence": "Génie"},
+      {"name": "Mathématiques – Analyse Avancée", "licence": "Mathématiques"},
+      {"name": "Droit des Affaires", "licence": "Droit"}
+    ]
+  },
+  {
+    "university": "Université de Saïda – Ahmed Ben Yahia El-Wancharissi",
+    "wilaya": "Saïda",
+    "url": "https://www.univ-saida.dz/",
+    "masters": [
+      {"name": "Informatique – Développement Logiciel", "licence": "Informatique"},
+      {"name": "Biotechnologie Alimentaire", "licence": "Biologie"},
+      {"name": "Sciences Économiques – Économie Internationale", "licence": "Économie"},
+      {"name": "Sciences Sociales – Sociologie Appliquée", "licence": "Sciences Sociales"}
+    ]
+  },
+  {
+    "university": "Université de Mascara – Mustapha Stambouli",
+    "wilaya": "Mascara",
+    "url": "https://www.univ-mascara.dz/",
+    "masters": [
+      {"name": "Génie Électrique et Automatisme", "licence": "Génie"},
+      {"name": "Économie – Finance Islamique", "licence": "Économie"},
+      {"name": "Agronomie – Protection des Plantes", "licence": "Agronomie"},
+      {"name": "Informatique – Systèmes Décisionnels", "licence": "Informatique"}
+    ]
+  },
+  {
+    "university": "Université de Tiaret – Ibn Khaldoun",
+    "wilaya": "Tiaret",
+    "url": "https://www.univ-tiaret.dz/",
+    "masters": [
+      {"name": "Génie Mécanique et Aéronautique", "licence": "Génie"},
+      {"name": "Intelligence Artificielle et Systèmes Autonomes", "licence": "Informatique"},
+      {"name": "Économie – Analyse Financière", "licence": "Économie"},
+      {"name": "Sciences de la Terre et Géologie", "licence": "Sciences"}
+    ]
+  }
+,
+  {
+    "university": "Université de Tipaza – Morsli Abdallah",
+    "wilaya": "Tipaza",
+    "url": "https://www.univ-tipaza.dz/",
+    "masters": [
+      {"name": "Informatique – Développement Web & Cloud", "licence": "Informatique"},
+      {"name": "Génie Civil – Matériaux & Structures", "licence": "Génie"},
+      {"name": "Finance & Comptabilité", "licence": "Économie"},
+      {"name": "Droit Administratif & Public", "licence": "Droit"}
+    ]
+  },
+  {
+    "university": "Université de Boumerdès – M'Hamed Bougara",
+    "wilaya": "Boumerdès",
+    "url": "https://www.univ-boumerdes.dz/",
+    "masters": [
+      {"name": "Génie des Hydrocarbures", "licence": "Génie"},
+      {"name": "Informatique Industrielle", "licence": "Informatique"},
+      {"name": "Sciences des Matériaux & Corrosion", "licence": "Chimie"},
+      {"name": "Mathématiques Appliquées au Génie", "licence": "Mathématiques"}
+    ]
+  },
+  {
+    "university": "Université de Chlef – Hassiba Benbouali",
+    "wilaya": "Chlef",
+    "url": "https://www.univ-chlef.dz/",
+    "masters": [
+      {"name": "Intelligence Artificielle & Data Mining", "licence": "Informatique"},
+      {"name": "Génie Civil – Ouvrages Hydrauliques", "licence": "Génie"},
+      {"name": "Économie – Gestion Publique", "licence": "Économie"},
+      {"name": "Biologie Marine & Aquaculture", "licence": "Biologie"}
+    ]
+  },
+  {
+    "university": "Université de Aïn Témouchent – Belhadj Bouchaib",
+    "wilaya": "Aïn Témouchent",
+    "url": "https://www.univ-aintemouchent.dz/",
+    "masters": [
+      {"name": "Informatique – Systèmes Répartis", "licence": "Informatique"},
+      {"name": "Génie Électrique – Systèmes Embarqués", "licence": "Génie"},
+      {"name": "Sciences Économiques – Marketing Digital", "licence": "Économie"},
+      {"name": "Biologie et Qualité Agroalimentaire", "licence": "Biologie"}
+    ]
+  },
+  {
+    "university": "Université de Mila – Abd Elhafid Boussouf",
+    "wilaya": "Mila",
+    "url": "https://www.univ-mila.dz/",
+    "masters": [
+      {"name": "Informatique – Programmation Avancée", "licence": "Informatique"},
+      {"name": "Mathématiques – Probabilités & Statistiques", "licence": "Mathématiques"},
+      {"name": "Agronomie – Sols & Production Végétale", "licence": "Agronomie"},
+      {"name": "Finances & Audit", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Bouira – Akli Mohand Oulhadj",
+    "wilaya": "Bouira",
+    "url": "https://www.univ-bouira.dz/",
+    "masters": [
+      {"name": "Génie Mécanique – Conception Avancée", "licence": "Génie"},
+      {"name": "Informatique – Systèmes Intelligents", "licence": "Informatique"},
+      {"name": "Mathématiques – Analyse & Modélisation", "licence": "Mathématiques"},
+      {"name": "Biotechnologie & Microbiologie", "licence": "Biologie"}
+    ]
+  },
+  {
+    "university": "Université de Oum El Bouaghi – Larbi Ben M'hidi",
+    "wilaya": "Oum El Bouaghi",
+    "url": "https://www.univ-oeb.dz/",
+    "masters": [
+      {"name": "Intelligence Artificielle et Sciences de données", "licence": "Informatique"},
+      {"name": "Génie Civil – Construction Durable", "licence": "Génie"},
+      {"name": "Architectures Distribuées", "licence": "Informatique"},
+      {"name": "Droit – Droit Privé Approfondi", "licence": "Droit"},
+      {"name": "Économie – Développement Local", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Relizane – Ahmed Zabana",
+    "wilaya": "Relizane",
+    "url": "https://www.univ-relizane.dz/",
+    "masters": [
+      {"name": "Informatique – Big Data & IA", "licence": "Informatique"},
+      {"name": "Génie Industriel et Logistique", "licence": "Génie"},
+      {"name": "Sciences Commerciales – Management", "licence": "Économie"},
+      {"name": "Biologie – Biotechnologies Agricoles", "licence": "Biologie"}
+    ]
+  },
+  {
+    "university": "Université de Naâma – Mustapha Lounès",
+    "wilaya": "Naâma",
+    "url": "https://www.univ-naama.dz/",
+    "masters": [
+      {"name": "Informatique – Développement d’Applications", "licence": "Informatique"},
+      {"name": "Sciences de la Nature – Écologie", "licence": "Sciences"},
+      {"name": "Économie – Gestion Financière", "licence": "Économie"},
+      {"name": "Droit – Droit Administratif", "licence": "Droit"}
+    ]
+  },
+  {
+    "university": "Université de Tindouf",
+    "wilaya": "Tindouf",
+    "url": "https://www.univ-tindouf.dz/",
+    "masters": [
+      {"name": "Énergies Renouvelables & Climat", "licence": "Physique"},
+      {"name": "Génie Informatique – Réseaux", "licence": "Informatique"},
+      {"name": "Géologie & Ressources Minières", "licence": "Sciences"},
+      {"name": "Sciences de Gestion – Management", "licence": "Économie"}
+    ]
+  }
+,
+  {
+    "university": "Université de El Bayadh",
+    "wilaya": "El Bayadh",
+    "url": "https://www.univ-elbayadh.dz/",
+    "masters": [
+      {"name": "Informatique – Systèmes Répartis", "licence": "Informatique"},
+      {"name": "Mathématiques – Analyse Avancée", "licence": "Mathématiques"},
+      {"name": "Sciences de la Nature – Environnement Saharien", "licence": "Sciences"},
+      {"name": "Économie – Gestion Publique", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Bordj Badji Mokhtar – Nord El Oued",
+    "wilaya": "El Oued",
+    "url": "https://www.univ-eloued.dz/",
+    "masters": [
+      {"name": "Informatique – Intelligence Artificielle", "licence": "Informatique"},
+      {"name": "Génie Civil – Travaux Hydrauliques", "licence": "Génie"},
+      {"name": "Biologie – Biochimie Appliquée", "licence": "Biologie"},
+      {"name": "Économie – Finance Islamique", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Tissemsilt",
+    "wilaya": "Tissemsilt",
+    "url": "https://www.univ-tissemsilt.dz/",
+    "masters": [
+      {"name": "Informatique – Développement Web", "licence": "Informatique"},
+      {"name": "Économie – Management des Organisations", "licence": "Économie"},
+      {"name": "Sciences Sociales – Psychologie", "licence": "Sciences Sociales"},
+      {"name": "Biologie – Microbiologie", "licence": "Biologie"}
+    ]
+  },
+  {
+    "university": "Université de M'Sila – Mohamed Boudiaf",
+    "wilaya": "M'Sila",
+    "url": "https://www.univ-msila.dz/",
+    "masters": [
+      {"name": "Intelligence Artificielle & Robotique", "licence": "Informatique"},
+      {"name": "Génie Mécanique – Modélisation", "licence": "Génie"},
+      {"name": "Mathématiques Appliquées", "licence": "Mathématiques"},
+      {"name": "Chimie – Matériaux & Nanotechnologie", "licence": "Chimie"}
+    ]
+  },
+  {
+    "university": "Université de Djelfa – Ziane Achour",
+    "wilaya": "Djelfa",
+    "url": "https://www.univ-djelfa.dz/",
+    "masters": [
+      {"name": "Informatique – Réseaux et Systèmes", "licence": "Informatique"},
+      {"name": "Physique – Énergie Renouvelable", "licence": "Physique"},
+      {"name": "Biologie – Biotechnologie", "licence": "Biologie"},
+      {"name": "Économie – Analyse Financière", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Bordj Badji Mokhtar – El Tarf",
+    "wilaya": "El Tarf",
+    "url": "https://www.univ-eltarf.dz/",
+    "masters": [
+      {"name": "Sciences de la Mer & Environnement", "licence": "Sciences"},
+      {"name": "Informatique – Systèmes Intelligents", "licence": "Informatique"},
+      {"name": "Agronomie – Production Végétale", "licence": "Agronomie"},
+      {"name": "Droit de l’Environnement", "licence": "Droit"}
+    ]
+  },
+  {
+    "university": "Université de Béni Abbès",
+    "wilaya": "Béni Abbès",
+    "url": "https://www.univ-beniabbes.dz/",
+    "masters": [
+      {"name": "Génie Civil – Structures Métalliques", "licence": "Génie"},
+      {"name": "Informatique – Administration Systèmes", "licence": "Informatique"},
+      {"name": "Hydrologie & Ressources en Eau", "licence": "Sciences"},
+      {"name": "Économie – Commerce & Marketing", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Timimoun",
+    "wilaya": "Timimoun",
+    "url": "https://www.univ-timimoun.dz/",
+    "masters": [
+      {"name": "Énergies – Photovoltaïque & Solaire", "licence": "Physique"},
+      {"name": "Informatique – Développement Mobile", "licence": "Informatique"},
+      {"name": "Géologie – Ressources Minières", "licence": "Sciences"},
+      {"name": "Management du Tourisme Saharien", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de In Salah",
+    "wilaya": "In Salah",
+    "url": "https://www.univ-insalah.dz/",
+    "masters": [
+      {"name": "Énergies du Sahara – Systèmes Thermiques", "licence": "Physique"},
+      {"name": "Informatique – Sécurité Informatique", "licence": "Informatique"},
+      {"name": "Sciences de l’Eau & Environnement", "licence": "Sciences"},
+      {"name": "Gestion & Développement Local", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de In Guezzam",
+    "wilaya": "In Guezzam",
+    "url": "https://www.univ-inguezzam.dz/",
+    "masters": [
+      {"name": "Énergies Renouvelables & Climat", "licence": "Physique"},
+      {"name": "Informatique – Réseaux Avancés", "licence": "Informatique"},
+      {"name": "Gestion des Ressources Naturelles", "licence": "Sciences"},
+      {"name": "Économie – Développement Saharien", "licence": "Économie"}
+    ]
+  }
+,
+  {
+    "university": "Université de Aïn Salah – Institut des Sciences et Technologies",
+    "wilaya": "Aïn Salah",
+    "url": "https://www.univ-insalah.dz/",
+    "masters": [
+      {"name": "Énergies Renouvelables – Systèmes Solaires", "licence": "Physique"},
+      {"name": "Informatique – Systèmes Embedded", "licence": "Informatique"},
+      {"name": "Géosciences – Hydrogéologie", "licence": "Sciences"},
+      {"name": "Management Public Local", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Bordj Al Houasse (Djanet)",
+    "wilaya": "Djanet",
+    "url": "https://www.univ-djanet.dz/",
+    "masters": [
+      {"name": "Tourisme Saharien & Développement", "licence": "Économie"},
+      {"name": "Géologie du Sahara", "licence": "Sciences"},
+      {"name": "Informatique – Réseaux & Cybersécurité", "licence": "Informatique"},
+      {"name": "Gestion Durable des Espaces Désertiques", "licence": "Sciences"}
+    ]
+  },
+  {
+    "university": "Université de El Meghaier",
+    "wilaya": "El Meghaier",
+    "url": "https://www.univ-elmeghaier.dz/",
+    "masters": [
+      {"name": "Énergies & Environnement Saharien", "licence": "Physique"},
+      {"name": "Informatique – Développement Logiciel", "licence": "Informatique"},
+      {"name": "Biologie – Écologie & Biodiversité", "licence": "Biologie"},
+      {"name": "Économie de l’Agriculture Saharienne", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Touggourt – Faculté des Sciences et Technologies",
+    "wilaya": "Touggourt",
+    "url": "https://www.univ-touggourt.dz/",
+    "masters": [
+      {"name": "Génie des Procédés Industriels", "licence": "Génie"},
+      {"name": "Informatique – IA & Machine Learning", "licence": "Informatique"},
+      {"name": "Chimie – Matériaux Polymères", "licence": "Chimie"},
+      {"name": "Sciences de Gestion – Management", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Bordj Baji Mokhtar – Djanet (Annexe)",
+    "wilaya": "Djanet",
+    "url": "https://www.univ-djanet-annexe.dz/",
+    "masters": [
+      {"name": "Sciences de la Terre – Géomorphologie", "licence": "Sciences"},
+      {"name": "Informatique – Systèmes Répartis", "licence": "Informatique"},
+      {"name": "Environnement & Ressources Naturelles", "licence": "Sciences"},
+      {"name": "Économie – Gestion de Projet", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université Centre Universitaire de Maghnia",
+    "wilaya": "Tlemcen",
+    "url": "https://www.cu-maghnia.dz/",
+    "masters": [
+      {"name": "Informatique – Systèmes d’Information", "licence": "Informatique"},
+      {"name": "Génie Civil – Travaux Publics", "licence": "Génie"},
+      {"name": "Sciences Commerciales – Marketing", "licence": "Économie"},
+      {"name": "Mathématiques – Modélisation", "licence": "Mathématiques"}
+    ]
+  },
+  {
+    "university": "Université de El Meniaa",
+    "wilaya": "El Meniaa",
+    "url": "https://www.univ-elmeniaa.dz/",
+    "masters": [
+      {"name": "Hydraulique & Gestion de l’Eau", "licence": "Sciences"},
+      {"name": "Informatique – Développement Web Avancé", "licence": "Informatique"},
+      {"name": "Physique – Énergie Solaire", "licence": "Physique"},
+      {"name": "Économie – Gestion des Ressources Sahariennes", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université Alger 3 – Faculté des Sciences Économiques",
+    "wilaya": "Alger",
+    "url": "https://www.univ-alger3.dz/",
+    "masters": [
+      {"name": "Finance & Marchés Financiers", "licence": "Économie"},
+      {"name": "Management Public & RH", "licence": "Économie"},
+      {"name": "Sciences Commerciales – Marketing Digital", "licence": "Économie"},
+      {"name": "Statistiques & Data Science", "licence": "Mathématiques"}
+    ]
+  },
+  {
+    "university": "Université Alger 2 – Abou El Kacem Saadallah",
+    "wilaya": "Alger",
+    "url": "https://www.univ-alger2.dz/",
+    "masters": [
+      {"name": "Psychologie Clinique", "licence": "Sciences Sociales"},
+      {"name": "Sociologie – Développement Social", "licence": "Sciences Sociales"},
+      {"name": "Langue Arabe – Linguistique", "licence": "Lettres"},
+      {"name": "Histoire & Civilisation", "licence": "Histoire"}
+    ]
+  },
+  {
+    "university": "Université de Ksar Chellala (Centre Universitaire)",
+    "wilaya": "Tiaret",
+    "url": "https://www.cu-ksarchellala.dz/",
+    "masters": [
+      {"name": "Informatique – Cybersécurité", "licence": "Informatique"},
+      {"name": "Gestion – Management Stratégique", "licence": "Économie"},
+      {"name": "Génie Industriel – Optimisation", "licence": "Génie"},
+      {"name": "Biologie – Biotechnologie Appliquée", "licence": "Biologie"}
+    ]
+  }
+,
+  {
+    "university": "Université de Bordj El Ameri (Centre Universitaire)",
+    "wilaya": "Médéa",
+    "url": "https://www.cu-bordjelameri.dz/",
+    "masters": [
+      {"name": "Informatique – Cloud & Virtualisation", "licence": "Informatique"},
+      {"name": "Génie Mécanique – Énergétique", "licence": "Génie"},
+      {"name": "Économie – Analyse Quantitative", "licence": "Économie"},
+      {"name": "Mathématiques – Statistiques", "licence": "Mathématiques"}
+    ]
+  },
+  {
+    "university": "Université de El Khroub (Constantine 3)",
+    "wilaya": "Constantine",
+    "url": "https://www.univ-constantine3.dz/",
+    "masters": [
+      {"name": "Génie Biomédical – Imagerie Médicale", "licence": "Génie"},
+      {"name": "Informatique – Vision Artificielle", "licence": "Informatique"},
+      {"name": "Biologie – Génétique & Thérapies", "licence": "Biologie"},
+      {"name": "Sciences de la Santé – Nutrition", "licence": "Médecine"}
+    ]
+  },
+  {
+    "university": "Université d' Alger 1)",
+    "wilaya": "Alger",
+    "url": "https://www.univ-reghaia.dz/",
+    "masters": [
+      {"name": "Intelligence Artificielle & Systèmes Experts", "licence": "Informatique"},
+      {"name": "Génie des Télécommunications", "licence": "Génie"},
+      {"name": "Mathématiques – Modélisation Stochastique", "licence": "Mathématiques"},
+      {"name": "Chimie – Électrochimie Appliquée", "licence": "Chimie"}
+    ]
+  },
+  {
+    "university": "Université de Bou Saâda (Centre Universitaire)",
+    "wilaya": "M'Sila",
+    "url": "https://www.cu-bousaada.dz/",
+    "masters": [
+      {"name": "Informatique – Développement Mobile Avancé", "licence": "Informatique"},
+      {"name": "Génie Industriel – Lean Manufacturing", "licence": "Génie"},
+      {"name": "Économie – Commerce International", "licence": "Économie"},
+      {"name": "Biologie – Biotechnologie des Plantes", "licence": "Biologie"}
+    ]
+  },
+  {
+    "university": "Université de Khemis Miliana – Djilali Bounaama",
+    "wilaya": "Aïn Defla",
+    "url": "https://www.univ-km.dz/",
+    "masters": [
+      {"name": "Informatique – IA & Réalité Augmentée", "licence": "Informatique"},
+      {"name": "Génie Civil – Matériaux Avancés", "licence": "Génie"},
+      {"name": "Physique – Optique & Lasers", "licence": "Physique"},
+      {"name": "Sciences Commerciales – Management", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Guelma – 8 Mai 1945",
+    "wilaya": "Guelma",
+    "url": "https://www.univ-guelma.dz/",
+    "masters": [
+      {"name": "Informatique – Systèmes Intelligents", "licence": "Informatique"},
+      {"name": "Génie des Procédés – Industrie Chimique", "licence": "Génie"},
+      {"name": "Biologie – Écologie & Écosystèmes", "licence": "Biologie"},
+      {"name": "Droit – Sciences Criminelles", "licence": "Droit"}
+    ]
+  },
+  {
+    "university": "Université de Tamanrasset (Centre de Recherche associé)",
+    "wilaya": "Tamanrasset",
+    "url": "https://www.univ-tam.dz/",
+    "masters": [
+      {"name": "Énergies – Thermodynamique du Sahara", "licence": "Physique"},
+      {"name": "Informatique – Cybersécurité Avancée", "licence": "Informatique"},
+      {"name": "Sciences de la Terre – Géophysique", "licence": "Sciences"},
+      {"name": "Management du Développement Durable", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Ouled Djellal",
+    "wilaya": "Ouled Djellal",
+    "url": "https://www.univ-ouleddjellal.dz/",
+    "masters": [
+      {"name": "Informatique – Systèmes Distribués", "licence": "Informatique"},
+      {"name": "Génie Civil – Ouvrages Routiers", "licence": "Génie"},
+      {"name": "Agronomie – Production Animale", "licence": "Agronomie"},
+      {"name": "Économie – Gestion de Projet", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Boussaada – Institut des Sciences Humaines",
+    "wilaya": "M'Sila",
+    "url": "https://www.cu-bousaada.dz/humaines",
+    "masters": [
+      {"name": "Psychologie du Travail", "licence": "Sciences Sociales"},
+      {"name": "Sociologie – Organisations & Institutions", "licence": "Sciences Sociales"},
+      {"name": "Histoire – Afrique du Nord", "licence": "Histoire"},
+      {"name": "Langue Française – Didactique", "licence": "Lettres"}
+    ]
+  },
+  {
+    "university": "Université Ikram Belkhir (Centre Universitaire)",
+    "wilaya": "Sidi Bel Abbès",
+    "url": "https://www.cu-ibkd.dz/",
+    "masters": [
+      {"name": "Informatique – IA et Robotique Mobile", "licence": "Informatique"},
+      {"name": "Génie Mécanique – Énergies Propulsives", "licence": "Génie"},
+      {"name": "Biologie – Biotechnologie Alimentaire", "licence": "Biologie"},
+      {"name": "Économie – Management Logistique", "licence": "Économie"}
+    ]
+  },
+  {
+    "university": "Université de Bordj El Amri (Annexe)",
+    "wilaya": "Médéa",
+    "url": "https://www.univ-bordjelamri-annexe.dz/",
+    "masters": [
+      {"name": "Mathématiques – Optimisation Numérique", "licence": "Mathématiques"},
+      {"name": "Informatique – Sécurité Système", "licence": "Informatique"},
+      {"name": "Génie des Structures", "licence": "Génie"},
+      {"name": "Finance & Comptabilité Avancée", "licence": "Économie"}
+    ]
+  }
+]
